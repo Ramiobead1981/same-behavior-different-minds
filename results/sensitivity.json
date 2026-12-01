@@ -1,0 +1,1955 @@
+{
+  "summary": {
+    "n_settings": 30,
+    "auc_default": 0.8054168475900998,
+    "auc_min": 0.7768128528006948,
+    "auc_max": 0.8612679114198871,
+    "brier_min": 0.11546078972949132,
+    "brier_max": 0.13831935184114627,
+    "claims_held": {
+      "phone_delays_onset": 28,
+      "headphones_onset_unchanged": 30,
+      "headphones_more_unnoticed": 30,
+      "dissociation": 30,
+      "group_raises_crossing_no_cw": 30,
+      "more_aborts_no_cw": 30,
+      "rolling_less_exposure": 30
+    },
+    "claims_failed_in": {
+      "phone_delays_onset": [
+        "U_look=3.0",
+        "U_phone=3.6"
+      ],
+      "headphones_onset_unchanged": [],
+      "headphones_more_unnoticed": [],
+      "dissociation": [],
+      "group_raises_crossing_no_cw": [],
+      "more_aborts_no_cw": [],
+      "rolling_less_exposure": []
+    }
+  },
+  "rows": [
+    {
+      "setting": "default",
+      "auc": 0.8054168475900998,
+      "brier": 0.12076219473028353,
+      "phone_delays_onset": true,
+      "headphones_onset_unchanged": true,
+      "headphones_more_unnoticed": true,
+      "dissociation": true,
+      "group_raises_crossing_no_cw": true,
+      "more_aborts_no_cw": true,
+      "rolling_less_exposure": true,
+      "scenarios": {
+        "baseline": {
+          "p_cross": 1.0,
+          "onset_median": 0.3,
+          "p_abort": 0.061,
+          "p_threat": 0.068,
+          "p_never_noticed": 0.07352941176470588,
+          "p_followed": 0.0
+        },
+        "phone": {
+          "p_cross": 0.962,
+          "onset_median": 2.0,
+          "p_abort": 0.051,
+          "p_threat": 0.057,
+          "p_never_noticed": 0.05263157894736842,
+          "p_followed": 0.0
+        },
+        "headphones": {
+          "p_cross": 0.998,
+          "onset_median": 0.3,
+          "p_abort": 0.036,
+          "p_threat": 0.068,
+          "p_never_noticed": 0.25,
+          "p_followed": 0.0
+        },
+        "no_crosswalk": {
+          "p_cross": 0.759,
+          "onset_median": 2.9,
+          "p_abort": 0.2,
+          "p_threat": 0.215,
+          "p_never_noticed": 0.03255813953488372,
+          "p_followed": 0.0
+        },
+        "group_no_crosswalk": {
+          "p_cross": 0.837,
+          "onset_median": 1.6,
+          "p_abort": 0.231,
+          "p_threat": 0.242,
+          "p_never_noticed": 0.01652892561983471,
+          "p_followed": 0.33811230585424135
+        },
+        "rolling": {
+          "p_cross": 1.0,
+          "onset_median": 0.3,
+          "p_abort": 0.029,
+          "p_threat": 0.032,
+          "p_never_noticed": 0.09375,
+          "p_followed": 0.0
+        }
+      }
+    },
+    {
+      "setting": "GAP_PENALTY=2.0",
+      "auc": 0.786962657403387,
+      "brier": 0.12347713073230474,
+      "phone_delays_onset": true,
+      "headphones_onset_unchanged": true,
+      "headphones_more_unnoticed": true,
+      "dissociation": true,
+      "group_raises_crossing_no_cw": true,
+      "more_aborts_no_cw": true,
+      "rolling_less_exposure": true,
+      "scenarios": {
+        "baseline": {
+          "p_cross": 1.0,
+          "onset_median": 0.3,
+          "p_abort": 0.056,
+          "p_threat": 0.064,
+          "p_never_noticed": 0.0625,
+          "p_followed": 0.0
+        },
+        "phone": {
+          "p_cross": 0.988,
+          "onset_median": 1.4,
+          "p_abort": 0.052,
+          "p_threat": 0.057,
+          "p_never_noticed": 0.05263157894736842,
+          "p_followed": 0.0
+        },
+        "headphones": {
+          "p_cross": 1.0,
+          "onset_median": 0.3,
+          "p_abort": 0.033,
+          "p_threat": 0.064,
+          "p_never_noticed": 0.25,
+          "p_followed": 0.0
+        },
+        "no_crosswalk": {
+          "p_cross": 0.814,
+          "onset_median": 1.6,
+          "p_abort": 0.21,
+          "p_threat": 0.225,
+          "p_never_noticed": 0.03111111111111111,
+          "p_followed": 0.0
+        },
+        "group_no_crosswalk": {
+          "p_cross": 0.879,
+          "onset_median": 1.6,
+          "p_abort": 0.235,
+          "p_threat": 0.249,
+          "p_never_noticed": 0.012048192771084338,
+          "p_followed": 0.3720136518771331
+        },
+        "rolling": {
+          "p_cross": 1.0,
+          "onset_median": 0.3,
+          "p_abort": 0.03,
+          "p_threat": 0.032,
+          "p_never_noticed": 0.0625,
+          "p_followed": 0.0
+        }
+      }
+    },
+    {
+      "setting": "GAP_PENALTY=6.0",
+      "auc": 0.8038428137212332,
+      "brier": 0.1266631124129101,
+      "phone_delays_onset": true,
+      "headphones_onset_unchanged": true,
+      "headphones_more_unnoticed": true,
+      "dissociation": true,
+      "group_raises_crossing_no_cw": true,
+      "more_aborts_no_cw": true,
+      "rolling_less_exposure": true,
+      "scenarios": {
+        "baseline": {
+          "p_cross": 0.988,
+          "onset_median": 0.3,
+          "p_abort": 0.062,
+          "p_threat": 0.071,
+          "p_never_noticed": 0.09859154929577464,
+          "p_followed": 0.0
+        },
+        "phone": {
+          "p_cross": 0.888,
+          "onset_median": 2.85,
+          "p_abort": 0.043,
+          "p_threat": 0.051,
+          "p_never_noticed": 0.0784313725490196,
+          "p_followed": 0.0
+        },
+        "headphones": {
+          "p_cross": 0.989,
+          "onset_median": 0.3,
+          "p_abort": 0.037,
+          "p_threat": 0.071,
+          "p_never_noticed": 0.28169014084507044,
+          "p_followed": 0.0
+        },
+        "no_crosswalk": {
+          "p_cross": 0.759,
+          "onset_median": 2.9,
+          "p_abort": 0.199,
+          "p_threat": 0.214,
+          "p_never_noticed": 0.03271028037383177,
+          "p_followed": 0.0
+        },
+        "group_no_crosswalk": {
+          "p_cross": 0.835,
+          "onset_median": 1.6,
+          "p_abort": 0.231,
+          "p_threat": 0.242,
+          "p_never_noticed": 0.01652892561983471,
+          "p_followed": 0.3377245508982036
+        },
+        "rolling": {
+          "p_cross": 0.992,
+          "onset_median": 0.3,
+          "p_abort": 0.03,
+          "p_threat": 0.034,
+          "p_never_noticed": 0.058823529411764705,
+          "p_followed": 0.0
+        }
+      }
+    },
+    {
+      "setting": "U_look=1.0",
+      "auc": 0.8054711246200608,
+      "brier": 0.12069367899521677,
+      "phone_delays_onset": true,
+      "headphones_onset_unchanged": true,
+      "headphones_more_unnoticed": true,
+      "dissociation": true,
+      "group_raises_crossing_no_cw": true,
+      "more_aborts_no_cw": true,
+      "rolling_less_exposure": true,
+      "scenarios": {
+        "baseline": {
+          "p_cross": 1.0,
+          "onset_median": 0.3,
+          "p_abort": 0.061,
+          "p_threat": 0.068,
+          "p_never_noticed": 0.07352941176470588,
+          "p_followed": 0.0
+        },
+        "phone": {
+          "p_cross": 0.497,
+          "onset_median": 4.2,
+          "p_abort": 0.025,
+          "p_threat": 0.028,
+          "p_never_noticed": 0.0,
+          "p_followed": 0.0
+        },
+        "headphones": {
+          "p_cross": 0.998,
+          "onset_median": 0.3,
+          "p_abort": 0.036,
+          "p_threat": 0.068,
+          "p_never_noticed": 0.25,
+          "p_followed": 0.0
+        },
+        "no_crosswalk": {
+          "p_cross": 0.759,
+          "onset_median": 2.9,
+          "p_abort": 0.2,
+          "p_threat": 0.215,
+          "p_never_noticed": 0.03255813953488372,
+          "p_followed": 0.0
+        },
+        "group_no_crosswalk": {
+          "p_cross": 0.836,
+          "onset_median": 1.6,
+          "p_abort": 0.231,
+          "p_threat": 0.242,
+          "p_never_noticed": 0.01652892561983471,
+          "p_followed": 0.33851674641148327
+        },
+        "rolling": {
+          "p_cross": 1.0,
+          "onset_median": 0.3,
+          "p_abort": 0.029,
+          "p_threat": 0.032,
+          "p_never_noticed": 0.09375,
+          "p_followed": 0.0
+        }
+      }
+    },
+    {
+      "setting": "U_look=3.0",
+      "auc": 0.8057425097698654,
+      "brier": 0.12074506579651685,
+      "phone_delays_onset": false,
+      "headphones_onset_unchanged": true,
+      "headphones_more_unnoticed": true,
+      "dissociation": true,
+      "group_raises_crossing_no_cw": true,
+      "more_aborts_no_cw": true,
+      "rolling_less_exposure": true,
+      "scenarios": {
+        "baseline": {
+          "p_cross": 1.0,
+          "onset_median": 0.3,
+          "p_abort": 0.061,
+          "p_threat": 0.068,
+          "p_never_noticed": 0.07352941176470588,
+          "p_followed": 0.0
+        },
+        "phone": {
+          "p_cross": 0.998,
+          "onset_median": 0.7,
+          "p_abort": 0.06,
+          "p_threat": 0.071,
+          "p_never_noticed": 0.08450704225352113,
+          "p_followed": 0.0
+        },
+        "headphones": {
+          "p_cross": 0.998,
+          "onset_median": 0.3,
+          "p_abort": 0.036,
+          "p_threat": 0.068,
+          "p_never_noticed": 0.25,
+          "p_followed": 0.0
+        },
+        "no_crosswalk": {
+          "p_cross": 0.759,
+          "onset_median": 2.9,
+          "p_abort": 0.2,
+          "p_threat": 0.215,
+          "p_never_noticed": 0.03255813953488372,
+          "p_followed": 0.0
+        },
+        "group_no_crosswalk": {
+          "p_cross": 0.837,
+          "onset_median": 1.6,
+          "p_abort": 0.231,
+          "p_threat": 0.242,
+          "p_never_noticed": 0.01652892561983471,
+          "p_followed": 0.33691756272401435
+        },
+        "rolling": {
+          "p_cross": 1.0,
+          "onset_median": 0.3,
+          "p_abort": 0.029,
+          "p_threat": 0.032,
+          "p_never_noticed": 0.09375,
+          "p_followed": 0.0
+        }
+      }
+    },
+    {
+      "setting": "U_phone=3.6",
+      "auc": 0.8054168475900998,
+      "brier": 0.12076219473028353,
+      "phone_delays_onset": false,
+      "headphones_onset_unchanged": true,
+      "headphones_more_unnoticed": true,
+      "dissociation": true,
+      "group_raises_crossing_no_cw": true,
+      "more_aborts_no_cw": true,
+      "rolling_less_exposure": true,
+      "scenarios": {
+        "baseline": {
+          "p_cross": 1.0,
+          "onset_median": 0.3,
+          "p_abort": 0.061,
+          "p_threat": 0.068,
+          "p_never_noticed": 0.07352941176470588,
+          "p_followed": 0.0
+        },
+        "phone": {
+          "p_cross": 0.998,
+          "onset_median": 0.7,
+          "p_abort": 0.06,
+          "p_threat": 0.071,
+          "p_never_noticed": 0.08450704225352113,
+          "p_followed": 0.0
+        },
+        "headphones": {
+          "p_cross": 0.998,
+          "onset_median": 0.3,
+          "p_abort": 0.036,
+          "p_threat": 0.068,
+          "p_never_noticed": 0.25,
+          "p_followed": 0.0
+        },
+        "no_crosswalk": {
+          "p_cross": 0.759,
+          "onset_median": 2.9,
+          "p_abort": 0.2,
+          "p_threat": 0.215,
+          "p_never_noticed": 0.03255813953488372,
+          "p_followed": 0.0
+        },
+        "group_no_crosswalk": {
+          "p_cross": 0.837,
+          "onset_median": 1.6,
+          "p_abort": 0.231,
+          "p_threat": 0.242,
+          "p_never_noticed": 0.01652892561983471,
+          "p_followed": 0.33811230585424135
+        },
+        "rolling": {
+          "p_cross": 1.0,
+          "onset_median": 0.3,
+          "p_abort": 0.029,
+          "p_threat": 0.032,
+          "p_never_noticed": 0.09375,
+          "p_followed": 0.0
+        }
+      }
+    },
+    {
+      "setting": "U_phone=5.6",
+      "auc": 0.8054168475900998,
+      "brier": 0.12076219473028353,
+      "phone_delays_onset": true,
+      "headphones_onset_unchanged": true,
+      "headphones_more_unnoticed": true,
+      "dissociation": true,
+      "group_raises_crossing_no_cw": true,
+      "more_aborts_no_cw": true,
+      "rolling_less_exposure": true,
+      "scenarios": {
+        "baseline": {
+          "p_cross": 1.0,
+          "onset_median": 0.3,
+          "p_abort": 0.061,
+          "p_threat": 0.068,
+          "p_never_noticed": 0.07352941176470588,
+          "p_followed": 0.0
+        },
+        "phone": {
+          "p_cross": 0.497,
+          "onset_median": 4.2,
+          "p_abort": 0.025,
+          "p_threat": 0.028,
+          "p_never_noticed": 0.0,
+          "p_followed": 0.0
+        },
+        "headphones": {
+          "p_cross": 0.998,
+          "onset_median": 0.3,
+          "p_abort": 0.036,
+          "p_threat": 0.068,
+          "p_never_noticed": 0.25,
+          "p_followed": 0.0
+        },
+        "no_crosswalk": {
+          "p_cross": 0.759,
+          "onset_median": 2.9,
+          "p_abort": 0.2,
+          "p_threat": 0.215,
+          "p_never_noticed": 0.03255813953488372,
+          "p_followed": 0.0
+        },
+        "group_no_crosswalk": {
+          "p_cross": 0.837,
+          "onset_median": 1.6,
+          "p_abort": 0.231,
+          "p_threat": 0.242,
+          "p_never_noticed": 0.01652892561983471,
+          "p_followed": 0.33811230585424135
+        },
+        "rolling": {
+          "p_cross": 1.0,
+          "onset_median": 0.3,
+          "p_abort": 0.029,
+          "p_threat": 0.032,
+          "p_never_noticed": 0.09375,
+          "p_followed": 0.0
+        }
+      }
+    },
+    {
+      "setting": "U_abort=0.25",
+      "auc": 0.789676508901433,
+      "brier": 0.12270632871280346,
+      "phone_delays_onset": true,
+      "headphones_onset_unchanged": true,
+      "headphones_more_unnoticed": true,
+      "dissociation": true,
+      "group_raises_crossing_no_cw": true,
+      "more_aborts_no_cw": true,
+      "rolling_less_exposure": true,
+      "scenarios": {
+        "baseline": {
+          "p_cross": 0.999,
+          "onset_median": 0.3,
+          "p_abort": 0.056,
+          "p_threat": 0.068,
+          "p_never_noticed": 0.07352941176470588,
+          "p_followed": 0.0
+        },
+        "phone": {
+          "p_cross": 0.964,
+          "onset_median": 2.0,
+          "p_abort": 0.051,
+          "p_threat": 0.057,
+          "p_never_noticed": 0.05263157894736842,
+          "p_followed": 0.0
+        },
+        "headphones": {
+          "p_cross": 0.998,
+          "onset_median": 0.3,
+          "p_abort": 0.031,
+          "p_threat": 0.068,
+          "p_never_noticed": 0.25,
+          "p_followed": 0.0
+        },
+        "no_crosswalk": {
+          "p_cross": 0.765,
+          "onset_median": 2.9,
+          "p_abort": 0.197,
+          "p_threat": 0.215,
+          "p_never_noticed": 0.03255813953488372,
+          "p_followed": 0.0
+        },
+        "group_no_crosswalk": {
+          "p_cross": 0.852,
+          "onset_median": 1.6,
+          "p_abort": 0.226,
+          "p_threat": 0.241,
+          "p_never_noticed": 0.016597510373443983,
+          "p_followed": 0.3403755868544601
+        },
+        "rolling": {
+          "p_cross": 1.0,
+          "onset_median": 0.3,
+          "p_abort": 0.027,
+          "p_threat": 0.032,
+          "p_never_noticed": 0.09375,
+          "p_followed": 0.0
+        }
+      }
+    },
+    {
+      "setting": "U_abort=0.75",
+      "auc": 0.7922275293095962,
+      "brier": 0.12272345764657015,
+      "phone_delays_onset": true,
+      "headphones_onset_unchanged": true,
+      "headphones_more_unnoticed": true,
+      "dissociation": true,
+      "group_raises_crossing_no_cw": true,
+      "more_aborts_no_cw": true,
+      "rolling_less_exposure": true,
+      "scenarios": {
+        "baseline": {
+          "p_cross": 0.999,
+          "onset_median": 0.3,
+          "p_abort": 0.062,
+          "p_threat": 0.068,
+          "p_never_noticed": 0.07352941176470588,
+          "p_followed": 0.0
+        },
+        "phone": {
+          "p_cross": 0.962,
+          "onset_median": 2.0,
+          "p_abort": 0.052,
+          "p_threat": 0.057,
+          "p_never_noticed": 0.05263157894736842,
+          "p_followed": 0.0
+        },
+        "headphones": {
+          "p_cross": 0.998,
+          "onset_median": 0.3,
+          "p_abort": 0.039,
+          "p_threat": 0.068,
+          "p_never_noticed": 0.25,
+          "p_followed": 0.0
+        },
+        "no_crosswalk": {
+          "p_cross": 0.758,
+          "onset_median": 2.9,
+          "p_abort": 0.202,
+          "p_threat": 0.215,
+          "p_never_noticed": 0.03255813953488372,
+          "p_followed": 0.0
+        },
+        "group_no_crosswalk": {
+          "p_cross": 0.834,
+          "onset_median": 1.6,
+          "p_abort": 0.236,
+          "p_threat": 0.243,
+          "p_never_noticed": 0.01646090534979424,
+          "p_followed": 0.33093525179856115
+        },
+        "rolling": {
+          "p_cross": 1.0,
+          "onset_median": 0.3,
+          "p_abort": 0.029,
+          "p_threat": 0.032,
+          "p_never_noticed": 0.09375,
+          "p_followed": 0.0
+        }
+      }
+    },
+    {
+      "setting": "U_continue=0.5",
+      "auc": 0.7954841511072513,
+      "brier": 0.12460764036090664,
+      "phone_delays_onset": true,
+      "headphones_onset_unchanged": true,
+      "headphones_more_unnoticed": true,
+      "dissociation": true,
+      "group_raises_crossing_no_cw": true,
+      "more_aborts_no_cw": true,
+      "rolling_less_exposure": true,
+      "scenarios": {
+        "baseline": {
+          "p_cross": 1.0,
+          "onset_median": 0.3,
+          "p_abort": 0.063,
+          "p_threat": 0.068,
+          "p_never_noticed": 0.07352941176470588,
+          "p_followed": 0.0
+        },
+        "phone": {
+          "p_cross": 0.963,
+          "onset_median": 2.0,
+          "p_abort": 0.052,
+          "p_threat": 0.057,
+          "p_never_noticed": 0.05263157894736842,
+          "p_followed": 0.0
+        },
+        "headphones": {
+          "p_cross": 0.999,
+          "onset_median": 0.3,
+          "p_abort": 0.041,
+          "p_threat": 0.068,
+          "p_never_noticed": 0.25,
+          "p_followed": 0.0
+        },
+        "no_crosswalk": {
+          "p_cross": 0.76,
+          "onset_median": 2.9,
+          "p_abort": 0.202,
+          "p_threat": 0.215,
+          "p_never_noticed": 0.03255813953488372,
+          "p_followed": 0.0
+        },
+        "group_no_crosswalk": {
+          "p_cross": 0.829,
+          "onset_median": 1.6,
+          "p_abort": 0.238,
+          "p_threat": 0.244,
+          "p_never_noticed": 0.01639344262295082,
+          "p_followed": 0.3172496984318456
+        },
+        "rolling": {
+          "p_cross": 1.0,
+          "onset_median": 0.3,
+          "p_abort": 0.029,
+          "p_threat": 0.032,
+          "p_never_noticed": 0.09375,
+          "p_followed": 0.0
+        }
+      }
+    },
+    {
+      "setting": "U_continue=1.5",
+      "auc": 0.8248480243161094,
+      "brier": 0.11793592065877878,
+      "phone_delays_onset": true,
+      "headphones_onset_unchanged": true,
+      "headphones_more_unnoticed": true,
+      "dissociation": true,
+      "group_raises_crossing_no_cw": true,
+      "more_aborts_no_cw": true,
+      "rolling_less_exposure": true,
+      "scenarios": {
+        "baseline": {
+          "p_cross": 1.0,
+          "onset_median": 0.3,
+          "p_abort": 0.054,
+          "p_threat": 0.068,
+          "p_never_noticed": 0.07352941176470588,
+          "p_followed": 0.0
+        },
+        "phone": {
+          "p_cross": 0.967,
+          "onset_median": 2.0,
+          "p_abort": 0.05,
+          "p_threat": 0.057,
+          "p_never_noticed": 0.05263157894736842,
+          "p_followed": 0.0
+        },
+        "headphones": {
+          "p_cross": 1.0,
+          "onset_median": 0.3,
+          "p_abort": 0.025,
+          "p_threat": 0.068,
+          "p_never_noticed": 0.25,
+          "p_followed": 0.0
+        },
+        "no_crosswalk": {
+          "p_cross": 0.771,
+          "onset_median": 2.9,
+          "p_abort": 0.192,
+          "p_threat": 0.215,
+          "p_never_noticed": 0.03255813953488372,
+          "p_followed": 0.0
+        },
+        "group_no_crosswalk": {
+          "p_cross": 0.864,
+          "onset_median": 1.6,
+          "p_abort": 0.22,
+          "p_threat": 0.243,
+          "p_never_noticed": 0.0205761316872428,
+          "p_followed": 0.33912037037037035
+        },
+        "rolling": {
+          "p_cross": 1.0,
+          "onset_median": 0.3,
+          "p_abort": 0.027,
+          "p_threat": 0.032,
+          "p_never_noticed": 0.09375,
+          "p_followed": 0.0
+        }
+      }
+    },
+    {
+      "setting": "NOISE=0.5",
+      "auc": 0.7985236647850631,
+      "brier": 0.12466759162909008,
+      "phone_delays_onset": true,
+      "headphones_onset_unchanged": true,
+      "headphones_more_unnoticed": true,
+      "dissociation": true,
+      "group_raises_crossing_no_cw": true,
+      "more_aborts_no_cw": true,
+      "rolling_less_exposure": true,
+      "scenarios": {
+        "baseline": {
+          "p_cross": 0.996,
+          "onset_median": 0.3,
+          "p_abort": 0.061,
+          "p_threat": 0.075,
+          "p_never_noticed": 0.06666666666666667,
+          "p_followed": 0.0
+        },
+        "phone": {
+          "p_cross": 0.013,
+          "onset_median": 3.6,
+          "p_abort": 0.0,
+          "p_threat": 0.0,
+          "p_never_noticed": 0.0,
+          "p_followed": 0.0
+        },
+        "headphones": {
+          "p_cross": 0.998,
+          "onset_median": 0.3,
+          "p_abort": 0.027,
+          "p_threat": 0.075,
+          "p_never_noticed": 0.22666666666666666,
+          "p_followed": 0.0
+        },
+        "no_crosswalk": {
+          "p_cross": 0.736,
+          "onset_median": 2.9,
+          "p_abort": 0.188,
+          "p_threat": 0.211,
+          "p_never_noticed": 0.03317535545023697,
+          "p_followed": 0.0
+        },
+        "group_no_crosswalk": {
+          "p_cross": 0.836,
+          "onset_median": 1.65,
+          "p_abort": 0.204,
+          "p_threat": 0.227,
+          "p_never_noticed": 0.022026431718061675,
+          "p_followed": 0.3456937799043062
+        },
+        "rolling": {
+          "p_cross": 0.999,
+          "onset_median": 0.3,
+          "p_abort": 0.03,
+          "p_threat": 0.038,
+          "p_never_noticed": 0.07894736842105263,
+          "p_followed": 0.0
+        }
+      }
+    },
+    {
+      "setting": "NOISE=1.5",
+      "auc": 0.7980894485453756,
+      "brier": 0.12201260689525228,
+      "phone_delays_onset": true,
+      "headphones_onset_unchanged": true,
+      "headphones_more_unnoticed": true,
+      "dissociation": true,
+      "group_raises_crossing_no_cw": true,
+      "more_aborts_no_cw": true,
+      "rolling_less_exposure": true,
+      "scenarios": {
+        "baseline": {
+          "p_cross": 0.998,
+          "onset_median": 0.3,
+          "p_abort": 0.062,
+          "p_threat": 0.069,
+          "p_never_noticed": 0.08695652173913043,
+          "p_followed": 0.0
+        },
+        "phone": {
+          "p_cross": 0.996,
+          "onset_median": 0.85,
+          "p_abort": 0.063,
+          "p_threat": 0.074,
+          "p_never_noticed": 0.0945945945945946,
+          "p_followed": 0.0
+        },
+        "headphones": {
+          "p_cross": 0.998,
+          "onset_median": 0.3,
+          "p_abort": 0.039,
+          "p_threat": 0.069,
+          "p_never_noticed": 0.2318840579710145,
+          "p_followed": 0.0
+        },
+        "no_crosswalk": {
+          "p_cross": 0.781,
+          "onset_median": 1.6,
+          "p_abort": 0.214,
+          "p_threat": 0.224,
+          "p_never_noticed": 0.026785714285714284,
+          "p_followed": 0.0
+        },
+        "group_no_crosswalk": {
+          "p_cross": 0.865,
+          "onset_median": 1.6,
+          "p_abort": 0.223,
+          "p_threat": 0.236,
+          "p_never_noticed": 0.01694915254237288,
+          "p_followed": 0.3606936416184971
+        },
+        "rolling": {
+          "p_cross": 0.999,
+          "onset_median": 0.3,
+          "p_abort": 0.032,
+          "p_threat": 0.035,
+          "p_never_noticed": 0.08571428571428572,
+          "p_followed": 0.0
+        }
+      }
+    },
+    {
+      "setting": "P_gap_large=0.25",
+      "auc": 0.8205601389491967,
+      "brier": 0.13067984738120014,
+      "phone_delays_onset": true,
+      "headphones_onset_unchanged": true,
+      "headphones_more_unnoticed": true,
+      "dissociation": true,
+      "group_raises_crossing_no_cw": true,
+      "more_aborts_no_cw": true,
+      "rolling_less_exposure": true,
+      "scenarios": {
+        "baseline": {
+          "p_cross": 0.996,
+          "onset_median": 0.3,
+          "p_abort": 0.095,
+          "p_threat": 0.101,
+          "p_never_noticed": 0.0297029702970297,
+          "p_followed": 0.0
+        },
+        "phone": {
+          "p_cross": 0.902,
+          "onset_median": 2.55,
+          "p_abort": 0.074,
+          "p_threat": 0.079,
+          "p_never_noticed": 0.012658227848101266,
+          "p_followed": 0.0
+        },
+        "headphones": {
+          "p_cross": 0.996,
+          "onset_median": 0.3,
+          "p_abort": 0.056,
+          "p_threat": 0.101,
+          "p_never_noticed": 0.15841584158415842,
+          "p_followed": 0.0
+        },
+        "no_crosswalk": {
+          "p_cross": 0.44,
+          "onset_median": 2.9,
+          "p_abort": 0.204,
+          "p_threat": 0.22,
+          "p_never_noticed": 0.02727272727272727,
+          "p_followed": 0.0
+        },
+        "group_no_crosswalk": {
+          "p_cross": 0.569,
+          "onset_median": 2.9,
+          "p_abort": 0.255,
+          "p_threat": 0.266,
+          "p_never_noticed": 0.018796992481203006,
+          "p_followed": 0.36203866432337434
+        },
+        "rolling": {
+          "p_cross": 0.999,
+          "onset_median": 0.3,
+          "p_abort": 0.05,
+          "p_threat": 0.054,
+          "p_never_noticed": 0.05555555555555555,
+          "p_followed": 0.0
+        }
+      }
+    },
+    {
+      "setting": "P_gap_large=0.75",
+      "auc": 0.7768128528006948,
+      "brier": 0.13831935184114627,
+      "phone_delays_onset": true,
+      "headphones_onset_unchanged": true,
+      "headphones_more_unnoticed": true,
+      "dissociation": true,
+      "group_raises_crossing_no_cw": true,
+      "more_aborts_no_cw": true,
+      "rolling_less_exposure": true,
+      "scenarios": {
+        "baseline": {
+          "p_cross": 1.0,
+          "onset_median": 0.3,
+          "p_abort": 0.023,
+          "p_threat": 0.026,
+          "p_never_noticed": 0.07692307692307693,
+          "p_followed": 0.0
+        },
+        "phone": {
+          "p_cross": 0.987,
+          "onset_median": 1.65,
+          "p_abort": 0.026,
+          "p_threat": 0.028,
+          "p_never_noticed": 0.03571428571428571,
+          "p_followed": 0.0
+        },
+        "headphones": {
+          "p_cross": 1.0,
+          "onset_median": 0.3,
+          "p_abort": 0.012,
+          "p_threat": 0.026,
+          "p_never_noticed": 0.3076923076923077,
+          "p_followed": 0.0
+        },
+        "no_crosswalk": {
+          "p_cross": 0.932,
+          "onset_median": 1.6,
+          "p_abort": 0.122,
+          "p_threat": 0.129,
+          "p_never_noticed": 0.03875968992248062,
+          "p_followed": 0.0
+        },
+        "group_no_crosswalk": {
+          "p_cross": 0.962,
+          "onset_median": 0.4,
+          "p_abort": 0.132,
+          "p_threat": 0.141,
+          "p_never_noticed": 0.0425531914893617,
+          "p_followed": 0.2972972972972973
+        },
+        "rolling": {
+          "p_cross": 1.0,
+          "onset_median": 0.3,
+          "p_abort": 0.007,
+          "p_threat": 0.01,
+          "p_never_noticed": 0.2,
+          "p_followed": 0.0
+        }
+      }
+    },
+    {
+      "setting": "P_yield_cw=0.8",
+      "auc": 0.8110616587060356,
+      "brier": 0.11984579677376535,
+      "phone_delays_onset": true,
+      "headphones_onset_unchanged": true,
+      "headphones_more_unnoticed": true,
+      "dissociation": true,
+      "group_raises_crossing_no_cw": true,
+      "more_aborts_no_cw": true,
+      "rolling_less_exposure": true,
+      "scenarios": {
+        "baseline": {
+          "p_cross": 0.994,
+          "onset_median": 0.3,
+          "p_abort": 0.13,
+          "p_threat": 0.142,
+          "p_never_noticed": 0.06338028169014084,
+          "p_followed": 0.0
+        },
+        "phone": {
+          "p_cross": 0.943,
+          "onset_median": 2.0,
+          "p_abort": 0.111,
+          "p_threat": 0.124,
+          "p_never_noticed": 0.03225806451612903,
+          "p_followed": 0.0
+        },
+        "headphones": {
+          "p_cross": 0.994,
+          "onset_median": 0.3,
+          "p_abort": 0.076,
+          "p_threat": 0.142,
+          "p_never_noticed": 0.19014084507042253,
+          "p_followed": 0.0
+        },
+        "no_crosswalk": {
+          "p_cross": 0.759,
+          "onset_median": 2.9,
+          "p_abort": 0.2,
+          "p_threat": 0.215,
+          "p_never_noticed": 0.03255813953488372,
+          "p_followed": 0.0
+        },
+        "group_no_crosswalk": {
+          "p_cross": 0.837,
+          "onset_median": 1.6,
+          "p_abort": 0.231,
+          "p_threat": 0.242,
+          "p_never_noticed": 0.01652892561983471,
+          "p_followed": 0.33811230585424135
+        },
+        "rolling": {
+          "p_cross": 0.999,
+          "onset_median": 0.3,
+          "p_abort": 0.064,
+          "p_threat": 0.072,
+          "p_never_noticed": 0.06944444444444445,
+          "p_followed": 0.0
+        }
+      }
+    },
+    {
+      "setting": "P_yield_cw=0.95",
+      "auc": 0.7926617455492836,
+      "brier": 0.12252647490825315,
+      "phone_delays_onset": true,
+      "headphones_onset_unchanged": true,
+      "headphones_more_unnoticed": true,
+      "dissociation": true,
+      "group_raises_crossing_no_cw": true,
+      "more_aborts_no_cw": true,
+      "rolling_less_exposure": true,
+      "scenarios": {
+        "baseline": {
+          "p_cross": 1.0,
+          "onset_median": 0.3,
+          "p_abort": 0.035,
+          "p_threat": 0.038,
+          "p_never_noticed": 0.02631578947368421,
+          "p_followed": 0.0
+        },
+        "phone": {
+          "p_cross": 0.971,
+          "onset_median": 2.0,
+          "p_abort": 0.024,
+          "p_threat": 0.027,
+          "p_never_noticed": 0.0,
+          "p_followed": 0.0
+        },
+        "headphones": {
+          "p_cross": 0.999,
+          "onset_median": 0.3,
+          "p_abort": 0.021,
+          "p_threat": 0.038,
+          "p_never_noticed": 0.21052631578947367,
+          "p_followed": 0.0
+        },
+        "no_crosswalk": {
+          "p_cross": 0.759,
+          "onset_median": 2.9,
+          "p_abort": 0.2,
+          "p_threat": 0.215,
+          "p_never_noticed": 0.03255813953488372,
+          "p_followed": 0.0
+        },
+        "group_no_crosswalk": {
+          "p_cross": 0.837,
+          "onset_median": 1.6,
+          "p_abort": 0.231,
+          "p_threat": 0.242,
+          "p_never_noticed": 0.01652892561983471,
+          "p_followed": 0.33811230585424135
+        },
+        "rolling": {
+          "p_cross": 1.0,
+          "onset_median": 0.3,
+          "p_abort": 0.018,
+          "p_threat": 0.019,
+          "p_never_noticed": 0.05263157894736842,
+          "p_followed": 0.0
+        }
+      }
+    },
+    {
+      "setting": "P_yield_mb=0.4",
+      "auc": 0.8099761181068172,
+      "brier": 0.1180044363938456,
+      "phone_delays_onset": true,
+      "headphones_onset_unchanged": true,
+      "headphones_more_unnoticed": true,
+      "dissociation": true,
+      "group_raises_crossing_no_cw": true,
+      "more_aborts_no_cw": true,
+      "rolling_less_exposure": true,
+      "scenarios": {
+        "baseline": {
+          "p_cross": 1.0,
+          "onset_median": 0.3,
+          "p_abort": 0.061,
+          "p_threat": 0.068,
+          "p_never_noticed": 0.07352941176470588,
+          "p_followed": 0.0
+        },
+        "phone": {
+          "p_cross": 0.962,
+          "onset_median": 2.0,
+          "p_abort": 0.051,
+          "p_threat": 0.057,
+          "p_never_noticed": 0.05263157894736842,
+          "p_followed": 0.0
+        },
+        "headphones": {
+          "p_cross": 0.998,
+          "onset_median": 0.3,
+          "p_abort": 0.036,
+          "p_threat": 0.068,
+          "p_never_noticed": 0.25,
+          "p_followed": 0.0
+        },
+        "no_crosswalk": {
+          "p_cross": 0.695,
+          "onset_median": 2.9,
+          "p_abort": 0.295,
+          "p_threat": 0.315,
+          "p_never_noticed": 0.01904761904761905,
+          "p_followed": 0.0
+        },
+        "group_no_crosswalk": {
+          "p_cross": 0.795,
+          "onset_median": 1.6,
+          "p_abort": 0.343,
+          "p_threat": 0.359,
+          "p_never_noticed": 0.019498607242339833,
+          "p_followed": 0.37610062893081764
+        },
+        "rolling": {
+          "p_cross": 1.0,
+          "onset_median": 0.3,
+          "p_abort": 0.029,
+          "p_threat": 0.032,
+          "p_never_noticed": 0.09375,
+          "p_followed": 0.0
+        }
+      }
+    },
+    {
+      "setting": "P_yield_mb=0.8",
+      "auc": 0.8195288753799391,
+      "brier": 0.11546078972949132,
+      "phone_delays_onset": true,
+      "headphones_onset_unchanged": true,
+      "headphones_more_unnoticed": true,
+      "dissociation": true,
+      "group_raises_crossing_no_cw": true,
+      "more_aborts_no_cw": true,
+      "rolling_less_exposure": true,
+      "scenarios": {
+        "baseline": {
+          "p_cross": 1.0,
+          "onset_median": 0.3,
+          "p_abort": 0.061,
+          "p_threat": 0.068,
+          "p_never_noticed": 0.07352941176470588,
+          "p_followed": 0.0
+        },
+        "phone": {
+          "p_cross": 0.962,
+          "onset_median": 2.0,
+          "p_abort": 0.051,
+          "p_threat": 0.057,
+          "p_never_noticed": 0.05263157894736842,
+          "p_followed": 0.0
+        },
+        "headphones": {
+          "p_cross": 0.998,
+          "onset_median": 0.3,
+          "p_abort": 0.036,
+          "p_threat": 0.068,
+          "p_never_noticed": 0.25,
+          "p_followed": 0.0
+        },
+        "no_crosswalk": {
+          "p_cross": 0.819,
+          "onset_median": 2.9,
+          "p_abort": 0.099,
+          "p_threat": 0.112,
+          "p_never_noticed": 0.07142857142857142,
+          "p_followed": 0.0
+        },
+        "group_no_crosswalk": {
+          "p_cross": 0.894,
+          "onset_median": 1.6,
+          "p_abort": 0.12,
+          "p_threat": 0.124,
+          "p_never_noticed": 0.024193548387096774,
+          "p_followed": 0.3076062639821029
+        },
+        "rolling": {
+          "p_cross": 1.0,
+          "onset_median": 0.3,
+          "p_abort": 0.029,
+          "p_threat": 0.032,
+          "p_never_noticed": 0.09375,
+          "p_followed": 0.0
+        }
+      }
+    },
+    {
+      "setting": "VISION_CYCLES=2",
+      "auc": 0.7817520625271386,
+      "brier": 0.12468472056285677,
+      "phone_delays_onset": true,
+      "headphones_onset_unchanged": true,
+      "headphones_more_unnoticed": true,
+      "dissociation": true,
+      "group_raises_crossing_no_cw": true,
+      "more_aborts_no_cw": true,
+      "rolling_less_exposure": true,
+      "scenarios": {
+        "baseline": {
+          "p_cross": 0.999,
+          "onset_median": 0.2,
+          "p_abort": 0.061,
+          "p_threat": 0.068,
+          "p_never_noticed": 0.029411764705882353,
+          "p_followed": 0.0
+        },
+        "phone": {
+          "p_cross": 0.964,
+          "onset_median": 1.8,
+          "p_abort": 0.064,
+          "p_threat": 0.065,
+          "p_never_noticed": 0.015384615384615385,
+          "p_followed": 0.0
+        },
+        "headphones": {
+          "p_cross": 1.0,
+          "onset_median": 0.2,
+          "p_abort": 0.039,
+          "p_threat": 0.068,
+          "p_never_noticed": 0.16176470588235295,
+          "p_followed": 0.0
+        },
+        "no_crosswalk": {
+          "p_cross": 0.798,
+          "onset_median": 2.6,
+          "p_abort": 0.203,
+          "p_threat": 0.22,
+          "p_never_noticed": 0.022727272727272728,
+          "p_followed": 0.0
+        },
+        "group_no_crosswalk": {
+          "p_cross": 0.883,
+          "onset_median": 1.45,
+          "p_abort": 0.242,
+          "p_threat": 0.254,
+          "p_never_noticed": 0.027559055118110236,
+          "p_followed": 0.33861834654586637
+        },
+        "rolling": {
+          "p_cross": 0.999,
+          "onset_median": 0.2,
+          "p_abort": 0.035,
+          "p_threat": 0.037,
+          "p_never_noticed": 0.05405405405405406,
+          "p_followed": 0.0
+        }
+      }
+    },
+    {
+      "setting": "VISION_CYCLES=6",
+      "auc": 0.7954841511072515,
+      "brier": 0.12256929724266989,
+      "phone_delays_onset": true,
+      "headphones_onset_unchanged": true,
+      "headphones_more_unnoticed": true,
+      "dissociation": true,
+      "group_raises_crossing_no_cw": true,
+      "more_aborts_no_cw": true,
+      "rolling_less_exposure": true,
+      "scenarios": {
+        "baseline": {
+          "p_cross": 0.999,
+          "onset_median": 0.4,
+          "p_abort": 0.046,
+          "p_threat": 0.053,
+          "p_never_noticed": 0.03773584905660377,
+          "p_followed": 0.0
+        },
+        "phone": {
+          "p_cross": 0.94,
+          "onset_median": 2.1,
+          "p_abort": 0.055,
+          "p_threat": 0.058,
+          "p_never_noticed": 0.017241379310344827,
+          "p_followed": 0.0
+        },
+        "headphones": {
+          "p_cross": 0.999,
+          "onset_median": 0.4,
+          "p_abort": 0.029,
+          "p_threat": 0.053,
+          "p_never_noticed": 0.16981132075471697,
+          "p_followed": 0.0
+        },
+        "no_crosswalk": {
+          "p_cross": 0.743,
+          "onset_median": 1.8,
+          "p_abort": 0.205,
+          "p_threat": 0.214,
+          "p_never_noticed": 0.004672897196261682,
+          "p_followed": 0.0
+        },
+        "group_no_crosswalk": {
+          "p_cross": 0.838,
+          "onset_median": 1.8,
+          "p_abort": 0.226,
+          "p_threat": 0.246,
+          "p_never_noticed": 0.008130081300813009,
+          "p_followed": 0.3436754176610978
+        },
+        "rolling": {
+          "p_cross": 0.999,
+          "onset_median": 0.4,
+          "p_abort": 0.022,
+          "p_threat": 0.025,
+          "p_never_noticed": 0.0,
+          "p_followed": 0.0
+        }
+      }
+    },
+    {
+      "setting": "HEARING_CYCLES=1",
+      "auc": 0.8054168475900998,
+      "brier": 0.12076219473028353,
+      "phone_delays_onset": true,
+      "headphones_onset_unchanged": true,
+      "headphones_more_unnoticed": true,
+      "dissociation": true,
+      "group_raises_crossing_no_cw": true,
+      "more_aborts_no_cw": true,
+      "rolling_less_exposure": true,
+      "scenarios": {
+        "baseline": {
+          "p_cross": 1.0,
+          "onset_median": 0.3,
+          "p_abort": 0.061,
+          "p_threat": 0.068,
+          "p_never_noticed": 0.07352941176470588,
+          "p_followed": 0.0
+        },
+        "phone": {
+          "p_cross": 0.962,
+          "onset_median": 2.0,
+          "p_abort": 0.051,
+          "p_threat": 0.057,
+          "p_never_noticed": 0.05263157894736842,
+          "p_followed": 0.0
+        },
+        "headphones": {
+          "p_cross": 1.0,
+          "onset_median": 0.3,
+          "p_abort": 0.048,
+          "p_threat": 0.068,
+          "p_never_noticed": 0.14705882352941177,
+          "p_followed": 0.0
+        },
+        "no_crosswalk": {
+          "p_cross": 0.759,
+          "onset_median": 2.9,
+          "p_abort": 0.2,
+          "p_threat": 0.215,
+          "p_never_noticed": 0.03255813953488372,
+          "p_followed": 0.0
+        },
+        "group_no_crosswalk": {
+          "p_cross": 0.837,
+          "onset_median": 1.6,
+          "p_abort": 0.231,
+          "p_threat": 0.242,
+          "p_never_noticed": 0.01652892561983471,
+          "p_followed": 0.33811230585424135
+        },
+        "rolling": {
+          "p_cross": 1.0,
+          "onset_median": 0.3,
+          "p_abort": 0.029,
+          "p_threat": 0.032,
+          "p_never_noticed": 0.09375,
+          "p_followed": 0.0
+        }
+      }
+    },
+    {
+      "setting": "HEARING_CYCLES=3",
+      "auc": 0.8054168475900998,
+      "brier": 0.12076219473028353,
+      "phone_delays_onset": true,
+      "headphones_onset_unchanged": true,
+      "headphones_more_unnoticed": true,
+      "dissociation": true,
+      "group_raises_crossing_no_cw": true,
+      "more_aborts_no_cw": true,
+      "rolling_less_exposure": true,
+      "scenarios": {
+        "baseline": {
+          "p_cross": 1.0,
+          "onset_median": 0.3,
+          "p_abort": 0.061,
+          "p_threat": 0.068,
+          "p_never_noticed": 0.07352941176470588,
+          "p_followed": 0.0
+        },
+        "phone": {
+          "p_cross": 0.962,
+          "onset_median": 2.0,
+          "p_abort": 0.051,
+          "p_threat": 0.057,
+          "p_never_noticed": 0.05263157894736842,
+          "p_followed": 0.0
+        },
+        "headphones": {
+          "p_cross": 0.999,
+          "onset_median": 0.3,
+          "p_abort": 0.029,
+          "p_threat": 0.068,
+          "p_never_noticed": 0.25,
+          "p_followed": 0.0
+        },
+        "no_crosswalk": {
+          "p_cross": 0.759,
+          "onset_median": 2.9,
+          "p_abort": 0.2,
+          "p_threat": 0.215,
+          "p_never_noticed": 0.03255813953488372,
+          "p_followed": 0.0
+        },
+        "group_no_crosswalk": {
+          "p_cross": 0.837,
+          "onset_median": 1.6,
+          "p_abort": 0.231,
+          "p_threat": 0.242,
+          "p_never_noticed": 0.01652892561983471,
+          "p_followed": 0.33811230585424135
+        },
+        "rolling": {
+          "p_cross": 1.0,
+          "onset_median": 0.3,
+          "p_abort": 0.029,
+          "p_threat": 0.032,
+          "p_never_noticed": 0.09375,
+          "p_followed": 0.0
+        }
+      }
+    },
+    {
+      "setting": "WAIT_CYCLES=10",
+      "auc": 0.8612679114198871,
+      "brier": 0.1162487206827593,
+      "phone_delays_onset": true,
+      "headphones_onset_unchanged": true,
+      "headphones_more_unnoticed": true,
+      "dissociation": true,
+      "group_raises_crossing_no_cw": true,
+      "more_aborts_no_cw": true,
+      "rolling_less_exposure": true,
+      "scenarios": {
+        "baseline": {
+          "p_cross": 0.998,
+          "onset_median": 0.3,
+          "p_abort": 0.059,
+          "p_threat": 0.064,
+          "p_never_noticed": 0.046875,
+          "p_followed": 0.0
+        },
+        "phone": {
+          "p_cross": 0.972,
+          "onset_median": 1.9,
+          "p_abort": 0.055,
+          "p_threat": 0.063,
+          "p_never_noticed": 0.06349206349206349,
+          "p_followed": 0.0
+        },
+        "headphones": {
+          "p_cross": 1.0,
+          "onset_median": 0.3,
+          "p_abort": 0.03,
+          "p_threat": 0.064,
+          "p_never_noticed": 0.28125,
+          "p_followed": 0.0
+        },
+        "no_crosswalk": {
+          "p_cross": 0.839,
+          "onset_median": 1.9,
+          "p_abort": 0.226,
+          "p_threat": 0.234,
+          "p_never_noticed": 0.01282051282051282,
+          "p_followed": 0.0
+        },
+        "group_no_crosswalk": {
+          "p_cross": 0.911,
+          "onset_median": 1.15,
+          "p_abort": 0.226,
+          "p_threat": 0.235,
+          "p_never_noticed": 0.01276595744680851,
+          "p_followed": 0.3194291986827662
+        },
+        "rolling": {
+          "p_cross": 0.999,
+          "onset_median": 0.3,
+          "p_abort": 0.027,
+          "p_threat": 0.031,
+          "p_never_noticed": 0.12903225806451613,
+          "p_followed": 0.0
+        }
+      }
+    },
+    {
+      "setting": "WAIT_CYCLES=30",
+      "auc": 0.8290816326530613,
+      "brier": 0.11791022725812876,
+      "phone_delays_onset": true,
+      "headphones_onset_unchanged": true,
+      "headphones_more_unnoticed": true,
+      "dissociation": true,
+      "group_raises_crossing_no_cw": true,
+      "more_aborts_no_cw": true,
+      "rolling_less_exposure": true,
+      "scenarios": {
+        "baseline": {
+          "p_cross": 0.995,
+          "onset_median": 0.3,
+          "p_abort": 0.063,
+          "p_threat": 0.069,
+          "p_never_noticed": 0.043478260869565216,
+          "p_followed": 0.0
+        },
+        "phone": {
+          "p_cross": 0.937,
+          "onset_median": 2.0,
+          "p_abort": 0.052,
+          "p_threat": 0.058,
+          "p_never_noticed": 0.05172413793103448,
+          "p_followed": 0.0
+        },
+        "headphones": {
+          "p_cross": 0.997,
+          "onset_median": 0.3,
+          "p_abort": 0.039,
+          "p_threat": 0.069,
+          "p_never_noticed": 0.2318840579710145,
+          "p_followed": 0.0
+        },
+        "no_crosswalk": {
+          "p_cross": 0.661,
+          "onset_median": 2.1,
+          "p_abort": 0.179,
+          "p_threat": 0.194,
+          "p_never_noticed": 0.020618556701030927,
+          "p_followed": 0.0
+        },
+        "group_no_crosswalk": {
+          "p_cross": 0.83,
+          "onset_median": 2.1,
+          "p_abort": 0.213,
+          "p_threat": 0.229,
+          "p_never_noticed": 0.03056768558951965,
+          "p_followed": 0.3421686746987952
+        },
+        "rolling": {
+          "p_cross": 0.998,
+          "onset_median": 0.3,
+          "p_abort": 0.029,
+          "p_threat": 0.033,
+          "p_never_noticed": 0.12121212121212122,
+          "p_followed": 0.0
+        }
+      }
+    },
+    {
+      "setting": "TRAFFIC_CYCLES=15",
+      "auc": 0.8150781589231437,
+      "brier": 0.11616307601392582,
+      "phone_delays_onset": true,
+      "headphones_onset_unchanged": true,
+      "headphones_more_unnoticed": true,
+      "dissociation": true,
+      "group_raises_crossing_no_cw": true,
+      "more_aborts_no_cw": true,
+      "rolling_less_exposure": true,
+      "scenarios": {
+        "baseline": {
+          "p_cross": 0.998,
+          "onset_median": 0.3,
+          "p_abort": 0.125,
+          "p_threat": 0.145,
+          "p_never_noticed": 0.06206896551724138,
+          "p_followed": 0.0
+        },
+        "phone": {
+          "p_cross": 0.961,
+          "onset_median": 1.9,
+          "p_abort": 0.106,
+          "p_threat": 0.125,
+          "p_never_noticed": 0.032,
+          "p_followed": 0.0
+        },
+        "headphones": {
+          "p_cross": 1.0,
+          "onset_median": 0.3,
+          "p_abort": 0.055,
+          "p_threat": 0.145,
+          "p_never_noticed": 0.2620689655172414,
+          "p_followed": 0.0
+        },
+        "no_crosswalk": {
+          "p_cross": 0.676,
+          "onset_median": 2.9,
+          "p_abort": 0.343,
+          "p_threat": 0.381,
+          "p_never_noticed": 0.023622047244094488,
+          "p_followed": 0.0
+        },
+        "group_no_crosswalk": {
+          "p_cross": 0.828,
+          "onset_median": 1.6,
+          "p_abort": 0.364,
+          "p_threat": 0.402,
+          "p_never_noticed": 0.014925373134328358,
+          "p_followed": 0.40942028985507245
+        },
+        "rolling": {
+          "p_cross": 0.999,
+          "onset_median": 0.3,
+          "p_abort": 0.061,
+          "p_threat": 0.072,
+          "p_never_noticed": 0.041666666666666664,
+          "p_followed": 0.0
+        }
+      }
+    },
+    {
+      "setting": "TRAFFIC_CYCLES=45",
+      "auc": 0.8035714285714286,
+      "brier": 0.1257467144563919,
+      "phone_delays_onset": true,
+      "headphones_onset_unchanged": true,
+      "headphones_more_unnoticed": true,
+      "dissociation": true,
+      "group_raises_crossing_no_cw": true,
+      "more_aborts_no_cw": true,
+      "rolling_less_exposure": true,
+      "scenarios": {
+        "baseline": {
+          "p_cross": 0.997,
+          "onset_median": 0.3,
+          "p_abort": 0.045,
+          "p_threat": 0.048,
+          "p_never_noticed": 0.0625,
+          "p_followed": 0.0
+        },
+        "phone": {
+          "p_cross": 0.95,
+          "onset_median": 2.0,
+          "p_abort": 0.045,
+          "p_threat": 0.047,
+          "p_never_noticed": 0.02127659574468085,
+          "p_followed": 0.0
+        },
+        "headphones": {
+          "p_cross": 0.998,
+          "onset_median": 0.3,
+          "p_abort": 0.029,
+          "p_threat": 0.048,
+          "p_never_noticed": 0.25,
+          "p_followed": 0.0
+        },
+        "no_crosswalk": {
+          "p_cross": 0.766,
+          "onset_median": 2.9,
+          "p_abort": 0.111,
+          "p_threat": 0.118,
+          "p_never_noticed": 0.025423728813559324,
+          "p_followed": 0.0
+        },
+        "group_no_crosswalk": {
+          "p_cross": 0.824,
+          "onset_median": 1.6,
+          "p_abort": 0.169,
+          "p_threat": 0.188,
+          "p_never_noticed": 0.03723404255319149,
+          "p_followed": 0.32402912621359226
+        },
+        "rolling": {
+          "p_cross": 0.999,
+          "onset_median": 0.3,
+          "p_abort": 0.017,
+          "p_threat": 0.021,
+          "p_never_noticed": 0.047619047619047616,
+          "p_followed": 0.0
+        }
+      }
+    },
+    {
+      "setting": "CROSS_HALF_CYCLES=20",
+      "auc": 0.7889709075119409,
+      "brier": 0.12371693580503848,
+      "phone_delays_onset": true,
+      "headphones_onset_unchanged": true,
+      "headphones_more_unnoticed": true,
+      "dissociation": true,
+      "group_raises_crossing_no_cw": true,
+      "more_aborts_no_cw": true,
+      "rolling_less_exposure": true,
+      "scenarios": {
+        "baseline": {
+          "p_cross": 1.0,
+          "onset_median": 0.3,
+          "p_abort": 0.029,
+          "p_threat": 0.032,
+          "p_never_noticed": 0.09375,
+          "p_followed": 0.0
+        },
+        "phone": {
+          "p_cross": 0.971,
+          "onset_median": 2.05,
+          "p_abort": 0.022,
+          "p_threat": 0.025,
+          "p_never_noticed": 0.0,
+          "p_followed": 0.0
+        },
+        "headphones": {
+          "p_cross": 1.0,
+          "onset_median": 0.3,
+          "p_abort": 0.015,
+          "p_threat": 0.032,
+          "p_never_noticed": 0.3125,
+          "p_followed": 0.0
+        },
+        "no_crosswalk": {
+          "p_cross": 0.821,
+          "onset_median": 2.9,
+          "p_abort": 0.102,
+          "p_threat": 0.118,
+          "p_never_noticed": 0.06779661016949153,
+          "p_followed": 0.0
+        },
+        "group_no_crosswalk": {
+          "p_cross": 0.891,
+          "onset_median": 1.6,
+          "p_abort": 0.124,
+          "p_threat": 0.137,
+          "p_never_noticed": 0.043795620437956206,
+          "p_followed": 0.29741863075196406
+        },
+        "rolling": {
+          "p_cross": 1.0,
+          "onset_median": 0.3,
+          "p_abort": 0.012,
+          "p_threat": 0.016,
+          "p_never_noticed": 0.125,
+          "p_followed": 0.0
+        }
+      }
+    },
+    {
+      "setting": "CROSS_HALF_CYCLES=60",
+      "auc": 0.80661094224924,
+      "brier": 0.11830419273476275,
+      "phone_delays_onset": true,
+      "headphones_onset_unchanged": true,
+      "headphones_more_unnoticed": true,
+      "dissociation": true,
+      "group_raises_crossing_no_cw": true,
+      "more_aborts_no_cw": true,
+      "rolling_less_exposure": true,
+      "scenarios": {
+        "baseline": {
+          "p_cross": 0.999,
+          "onset_median": 0.3,
+          "p_abort": 0.096,
+          "p_threat": 0.105,
+          "p_never_noticed": 0.0380952380952381,
+          "p_followed": 0.0
+        },
+        "phone": {
+          "p_cross": 0.953,
+          "onset_median": 2.0,
+          "p_abort": 0.077,
+          "p_threat": 0.084,
+          "p_never_noticed": 0.03571428571428571,
+          "p_followed": 0.0
+        },
+        "headphones": {
+          "p_cross": 0.996,
+          "onset_median": 0.3,
+          "p_abort": 0.062,
+          "p_threat": 0.105,
+          "p_never_noticed": 0.14285714285714285,
+          "p_followed": 0.0
+        },
+        "no_crosswalk": {
+          "p_cross": 0.707,
+          "onset_median": 2.9,
+          "p_abort": 0.278,
+          "p_threat": 0.291,
+          "p_never_noticed": 0.01718213058419244,
+          "p_followed": 0.0
+        },
+        "group_no_crosswalk": {
+          "p_cross": 0.789,
+          "onset_median": 1.6,
+          "p_abort": 0.331,
+          "p_threat": 0.343,
+          "p_never_noticed": 0.0029154518950437317,
+          "p_followed": 0.37515842839036756
+        },
+        "rolling": {
+          "p_cross": 1.0,
+          "onset_median": 0.3,
+          "p_abort": 0.044,
+          "p_threat": 0.044,
+          "p_never_noticed": 0.0,
+          "p_followed": 0.0
+        }
+      }
+    },
+    {
+      "setting": "GLANCE_P=0.125",
+      "auc": 0.8054168475900998,
+      "brier": 0.12076219473028353,
+      "phone_delays_onset": true,
+      "headphones_onset_unchanged": true,
+      "headphones_more_unnoticed": true,
+      "dissociation": true,
+      "group_raises_crossing_no_cw": true,
+      "more_aborts_no_cw": true,
+      "rolling_less_exposure": true,
+      "scenarios": {
+        "baseline": {
+          "p_cross": 1.0,
+          "onset_median": 0.3,
+          "p_abort": 0.061,
+          "p_threat": 0.068,
+          "p_never_noticed": 0.07352941176470588,
+          "p_followed": 0.0
+        },
+        "phone": {
+          "p_cross": 0.962,
+          "onset_median": 2.0,
+          "p_abort": 0.051,
+          "p_threat": 0.057,
+          "p_never_noticed": 0.05263157894736842,
+          "p_followed": 0.0
+        },
+        "headphones": {
+          "p_cross": 1.0,
+          "onset_median": 0.3,
+          "p_abort": 0.022,
+          "p_threat": 0.068,
+          "p_never_noticed": 0.36764705882352944,
+          "p_followed": 0.0
+        },
+        "no_crosswalk": {
+          "p_cross": 0.759,
+          "onset_median": 2.9,
+          "p_abort": 0.2,
+          "p_threat": 0.215,
+          "p_never_noticed": 0.03255813953488372,
+          "p_followed": 0.0
+        },
+        "group_no_crosswalk": {
+          "p_cross": 0.837,
+          "onset_median": 1.6,
+          "p_abort": 0.231,
+          "p_threat": 0.242,
+          "p_never_noticed": 0.01652892561983471,
+          "p_followed": 0.33811230585424135
+        },
+        "rolling": {
+          "p_cross": 1.0,
+          "onset_median": 0.3,
+          "p_abort": 0.029,
+          "p_threat": 0.032,
+          "p_never_noticed": 0.09375,
+          "p_followed": 0.0
+        }
+      }
+    },
+    {
+      "setting": "GLANCE_P=0.5",
+      "auc": 0.8054168475900998,
+      "brier": 0.12076219473028353,
+      "phone_delays_onset": true,
+      "headphones_onset_unchanged": true,
+      "headphones_more_unnoticed": true,
+      "dissociation": true,
+      "group_raises_crossing_no_cw": true,
+      "more_aborts_no_cw": true,
+      "rolling_less_exposure": true,
+      "scenarios": {
+        "baseline": {
+          "p_cross": 1.0,
+          "onset_median": 0.3,
+          "p_abort": 0.061,
+          "p_threat": 0.068,
+          "p_never_noticed": 0.07352941176470588,
+          "p_followed": 0.0
+        },
+        "phone": {
+          "p_cross": 0.962,
+          "onset_median": 2.0,
+          "p_abort": 0.051,
+          "p_threat": 0.057,
+          "p_never_noticed": 0.05263157894736842,
+          "p_followed": 0.0
+        },
+        "headphones": {
+          "p_cross": 0.998,
+          "onset_median": 0.3,
+          "p_abort": 0.051,
+          "p_threat": 0.068,
+          "p_never_noticed": 0.1323529411764706,
+          "p_followed": 0.0
+        },
+        "no_crosswalk": {
+          "p_cross": 0.759,
+          "onset_median": 2.9,
+          "p_abort": 0.2,
+          "p_threat": 0.215,
+          "p_never_noticed": 0.03255813953488372,
+          "p_followed": 0.0
+        },
+        "group_no_crosswalk": {
+          "p_cross": 0.837,
+          "onset_median": 1.6,
+          "p_abort": 0.231,
+          "p_threat": 0.242,
+          "p_never_noticed": 0.01652892561983471,
+          "p_followed": 0.33811230585424135
+        },
+        "rolling": {
+          "p_cross": 1.0,
+          "onset_median": 0.3,
+          "p_abort": 0.029,
+          "p_threat": 0.032,
+          "p_never_noticed": 0.09375,
+          "p_followed": 0.0
+        }
+      }
+    }
+  ]
+}

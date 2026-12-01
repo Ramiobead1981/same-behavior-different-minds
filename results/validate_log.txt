@@ -1,0 +1,18 @@
+243 pedestrians, 196 crossed, 154 videos
+fold 0: train logloss 0.381  params U_cross=-0.47, B_crosswalk=3.86, U_keep_walking=1.72
+fold 1: train logloss 0.377  params U_cross=-0.51, B_crosswalk=4.03, U_keep_walking=-1.11
+fold 2: train logloss 0.367  params U_cross=-0.22, B_crosswalk=4.10, U_keep_walking=3.57
+fold 3: train logloss 0.418  params U_cross=1.06, B_crosswalk=2.52, U_keep_walking=1.86
+fold 4: train logloss 0.332  params U_cross=-0.62, B_crosswalk=4.81, U_keep_walking=4.23
+model {'AUC': 0.796, 'Brier': 0.123, 'LogLoss': 0.404, 'Accuracy': np.float64(0.811), 'BalancedAcc': np.float64(0.64)}
+logistic_regression {'AUC': 0.796, 'Brier': 0.123, 'LogLoss': 0.405, 'Accuracy': np.float64(0.815), 'BalancedAcc': np.float64(0.643)}
+crosswalk_only {'AUC': 0.734, 'Brier': 0.121, 'LogLoss': 0.39, 'Accuracy': np.float64(0.786), 'BalancedAcc': np.float64(0.52)}
+base_rate {'AUC': 0.399, 'Brier': 0.158, 'LogLoss': 0.497, 'Accuracy': np.float64(0.807), 'BalancedAcc': np.float64(0.5)}
+cw=no|standing|alone             n= 18 obs=0.39 model=0.44 lr=0.52
+cw=no|standing|group             n= 13 obs=0.77 model=0.48 lr=0.75
+cw=no|walking|alone              n= 21 obs=0.38 model=0.54 lr=0.41
+cw=no|walking|group              n= 15 obs=0.53 model=0.58 lr=0.62
+cw=yes|standing|alone            n= 28 obs=0.96 model=0.94 lr=0.90
+cw=yes|standing|group            n= 57 obs=0.95 model=0.97 lr=0.95
+cw=yes|walking|alone             n= 41 obs=0.78 model=0.94 lr=0.85
+cw=yes|walking|group             n= 50 obs=1.00 model=0.97 lr=0.93

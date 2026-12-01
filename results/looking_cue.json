@@ -1,0 +1,78 @@
+{
+  "n": 243,
+  "n_looked": 161,
+  "p_cross_looked": 0.8633540372670807,
+  "p_cross_not_looked": 0.6951219512195121,
+  "n_cross_looked": 139,
+  "n_cross_not_looked": 57,
+  "by_crosswalk": {
+    "crosswalk": {
+      "n_looked": 124,
+      "p_cross_looked": 0.9516129032258065,
+      "n_not": 52,
+      "p_cross_not": 0.8653846153846154
+    },
+    "no_crosswalk": {
+      "n_looked": 37,
+      "p_cross_looked": 0.5675675675675675,
+      "n_not": 30,
+      "p_cross_not": 0.4
+    }
+  },
+  "auc": {
+    "context_lr": 0.7958098132870169,
+    "context_look_lr": 0.7953213200173687,
+    "model": 0.7956469821971341,
+    "model_look": 0.7919018671298307
+  },
+  "brier": {
+    "context_lr": 0.12349476878684877,
+    "context_look_lr": 0.12372764971977225,
+    "model": 0.12255554720164609,
+    "model_look": 0.12348331034390195
+  },
+  "ci_auc_gain_context": [
+    -0.03760034449148524,
+    0.03612914194445088
+  ],
+  "ci_auc_gain_model": [
+    -0.03426466175044381,
+    0.02714736292454737
+  ],
+  "window_frames_median": {
+    "crossers": 52.0,
+    "non_crossers": 35.0,
+    "looked": 55.0,
+    "not_looked": 35.0
+  },
+  "by_window_tertile": [
+    {
+      "n_looked": 41,
+      "p_cross_looked": 0.8536585365853658,
+      "n_not": 39,
+      "p_cross_not": 0.6410256410256411
+    },
+    {
+      "n_looked": 59,
+      "p_cross_looked": 0.864406779661017,
+      "n_not": 23,
+      "p_cross_not": 0.782608695652174
+    },
+    {
+      "n_looked": 61,
+      "p_cross_looked": 0.8688524590163934,
+      "n_not": 20,
+      "p_cross_not": 0.7
+    }
+  ],
+  "diff_looked_minus_not": 0.16823208604756856,
+  "ci_diff": [
+    0.03952481538149497,
+    0.29502009848369215
+  ],
+  "adj_look_coef": 0.7381910894938137,
+  "ci_adj_look_coef": [
+    -0.23272231080394418,
+    1.7778045661703175
+  ]
+}

@@ -1,0 +1,60 @@
+default 0.805 0.121 {'phone_delays_onset': True, 'headphones_onset_unchanged': True, 'headphones_more_unnoticed': True, 'dissociation': True, 'group_raises_crossing_no_cw': True, 'more_aborts_no_cw': True, 'rolling_less_exposure': True}
+GAP_PENALTY=2.0 0.787 0.123 {'phone_delays_onset': True, 'headphones_onset_unchanged': True, 'headphones_more_unnoticed': True, 'dissociation': True, 'group_raises_crossing_no_cw': True, 'more_aborts_no_cw': True, 'rolling_less_exposure': True}
+GAP_PENALTY=6.0 0.804 0.127 {'phone_delays_onset': True, 'headphones_onset_unchanged': True, 'headphones_more_unnoticed': True, 'dissociation': True, 'group_raises_crossing_no_cw': True, 'more_aborts_no_cw': True, 'rolling_less_exposure': True}
+U_look=1.0 0.805 0.121 {'phone_delays_onset': True, 'headphones_onset_unchanged': True, 'headphones_more_unnoticed': True, 'dissociation': True, 'group_raises_crossing_no_cw': True, 'more_aborts_no_cw': True, 'rolling_less_exposure': True}
+U_look=3.0 0.806 0.121 {'phone_delays_onset': False, 'headphones_onset_unchanged': True, 'headphones_more_unnoticed': True, 'dissociation': True, 'group_raises_crossing_no_cw': True, 'more_aborts_no_cw': True, 'rolling_less_exposure': True}
+U_phone=3.6 0.805 0.121 {'phone_delays_onset': False, 'headphones_onset_unchanged': True, 'headphones_more_unnoticed': True, 'dissociation': True, 'group_raises_crossing_no_cw': True, 'more_aborts_no_cw': True, 'rolling_less_exposure': True}
+U_phone=5.6 0.805 0.121 {'phone_delays_onset': True, 'headphones_onset_unchanged': True, 'headphones_more_unnoticed': True, 'dissociation': True, 'group_raises_crossing_no_cw': True, 'more_aborts_no_cw': True, 'rolling_less_exposure': True}
+U_abort=0.25 0.79 0.123 {'phone_delays_onset': True, 'headphones_onset_unchanged': True, 'headphones_more_unnoticed': True, 'dissociation': True, 'group_raises_crossing_no_cw': True, 'more_aborts_no_cw': True, 'rolling_less_exposure': True}
+U_abort=0.75 0.792 0.123 {'phone_delays_onset': True, 'headphones_onset_unchanged': True, 'headphones_more_unnoticed': True, 'dissociation': True, 'group_raises_crossing_no_cw': True, 'more_aborts_no_cw': True, 'rolling_less_exposure': True}
+U_continue=0.5 0.795 0.125 {'phone_delays_onset': True, 'headphones_onset_unchanged': True, 'headphones_more_unnoticed': True, 'dissociation': True, 'group_raises_crossing_no_cw': True, 'more_aborts_no_cw': True, 'rolling_less_exposure': True}
+U_continue=1.5 0.825 0.118 {'phone_delays_onset': True, 'headphones_onset_unchanged': True, 'headphones_more_unnoticed': True, 'dissociation': True, 'group_raises_crossing_no_cw': True, 'more_aborts_no_cw': True, 'rolling_less_exposure': True}
+NOISE=0.5 0.799 0.125 {'phone_delays_onset': True, 'headphones_onset_unchanged': True, 'headphones_more_unnoticed': True, 'dissociation': True, 'group_raises_crossing_no_cw': True, 'more_aborts_no_cw': True, 'rolling_less_exposure': True}
+NOISE=1.5 0.798 0.122 {'phone_delays_onset': True, 'headphones_onset_unchanged': True, 'headphones_more_unnoticed': True, 'dissociation': True, 'group_raises_crossing_no_cw': True, 'more_aborts_no_cw': True, 'rolling_less_exposure': True}
+P_gap_large=0.25 0.821 0.131 {'phone_delays_onset': True, 'headphones_onset_unchanged': True, 'headphones_more_unnoticed': True, 'dissociation': True, 'group_raises_crossing_no_cw': True, 'more_aborts_no_cw': True, 'rolling_less_exposure': True}
+P_gap_large=0.75 0.777 0.138 {'phone_delays_onset': True, 'headphones_onset_unchanged': True, 'headphones_more_unnoticed': True, 'dissociation': True, 'group_raises_crossing_no_cw': True, 'more_aborts_no_cw': True, 'rolling_less_exposure': True}
+P_yield_cw=0.8 0.811 0.12 {'phone_delays_onset': True, 'headphones_onset_unchanged': True, 'headphones_more_unnoticed': True, 'dissociation': True, 'group_raises_crossing_no_cw': True, 'more_aborts_no_cw': True, 'rolling_less_exposure': True}
+P_yield_cw=0.95 0.793 0.123 {'phone_delays_onset': True, 'headphones_onset_unchanged': True, 'headphones_more_unnoticed': True, 'dissociation': True, 'group_raises_crossing_no_cw': True, 'more_aborts_no_cw': True, 'rolling_less_exposure': True}
+P_yield_mb=0.4 0.81 0.118 {'phone_delays_onset': True, 'headphones_onset_unchanged': True, 'headphones_more_unnoticed': True, 'dissociation': True, 'group_raises_crossing_no_cw': True, 'more_aborts_no_cw': True, 'rolling_less_exposure': True}
+P_yield_mb=0.8 0.82 0.115 {'phone_delays_onset': True, 'headphones_onset_unchanged': True, 'headphones_more_unnoticed': True, 'dissociation': True, 'group_raises_crossing_no_cw': True, 'more_aborts_no_cw': True, 'rolling_less_exposure': True}
+VISION_CYCLES=2 0.782 0.125 {'phone_delays_onset': True, 'headphones_onset_unchanged': True, 'headphones_more_unnoticed': True, 'dissociation': True, 'group_raises_crossing_no_cw': True, 'more_aborts_no_cw': True, 'rolling_less_exposure': True}
+VISION_CYCLES=6 0.795 0.123 {'phone_delays_onset': True, 'headphones_onset_unchanged': True, 'headphones_more_unnoticed': True, 'dissociation': True, 'group_raises_crossing_no_cw': True, 'more_aborts_no_cw': True, 'rolling_less_exposure': True}
+HEARING_CYCLES=1 0.805 0.121 {'phone_delays_onset': True, 'headphones_onset_unchanged': True, 'headphones_more_unnoticed': True, 'dissociation': True, 'group_raises_crossing_no_cw': True, 'more_aborts_no_cw': True, 'rolling_less_exposure': True}
+HEARING_CYCLES=3 0.805 0.121 {'phone_delays_onset': True, 'headphones_onset_unchanged': True, 'headphones_more_unnoticed': True, 'dissociation': True, 'group_raises_crossing_no_cw': True, 'more_aborts_no_cw': True, 'rolling_less_exposure': True}
+WAIT_CYCLES=10 0.861 0.116 {'phone_delays_onset': True, 'headphones_onset_unchanged': True, 'headphones_more_unnoticed': True, 'dissociation': True, 'group_raises_crossing_no_cw': True, 'more_aborts_no_cw': True, 'rolling_less_exposure': True}
+WAIT_CYCLES=30 0.829 0.118 {'phone_delays_onset': True, 'headphones_onset_unchanged': True, 'headphones_more_unnoticed': True, 'dissociation': True, 'group_raises_crossing_no_cw': True, 'more_aborts_no_cw': True, 'rolling_less_exposure': True}
+TRAFFIC_CYCLES=15 0.815 0.116 {'phone_delays_onset': True, 'headphones_onset_unchanged': True, 'headphones_more_unnoticed': True, 'dissociation': True, 'group_raises_crossing_no_cw': True, 'more_aborts_no_cw': True, 'rolling_less_exposure': True}
+TRAFFIC_CYCLES=45 0.804 0.126 {'phone_delays_onset': True, 'headphones_onset_unchanged': True, 'headphones_more_unnoticed': True, 'dissociation': True, 'group_raises_crossing_no_cw': True, 'more_aborts_no_cw': True, 'rolling_less_exposure': True}
+CROSS_HALF_CYCLES=20 0.789 0.124 {'phone_delays_onset': True, 'headphones_onset_unchanged': True, 'headphones_more_unnoticed': True, 'dissociation': True, 'group_raises_crossing_no_cw': True, 'more_aborts_no_cw': True, 'rolling_less_exposure': True}
+CROSS_HALF_CYCLES=60 0.807 0.118 {'phone_delays_onset': True, 'headphones_onset_unchanged': True, 'headphones_more_unnoticed': True, 'dissociation': True, 'group_raises_crossing_no_cw': True, 'more_aborts_no_cw': True, 'rolling_less_exposure': True}
+GLANCE_P=0.125 0.805 0.121 {'phone_delays_onset': True, 'headphones_onset_unchanged': True, 'headphones_more_unnoticed': True, 'dissociation': True, 'group_raises_crossing_no_cw': True, 'more_aborts_no_cw': True, 'rolling_less_exposure': True}
+GLANCE_P=0.5 0.805 0.121 {'phone_delays_onset': True, 'headphones_onset_unchanged': True, 'headphones_more_unnoticed': True, 'dissociation': True, 'group_raises_crossing_no_cw': True, 'more_aborts_no_cw': True, 'rolling_less_exposure': True}
+{
+  "n_settings": 30,
+  "auc_default": 0.8054168475900998,
+  "auc_min": 0.7768128528006948,
+  "auc_max": 0.8612679114198871,
+  "brier_min": 0.11546078972949132,
+  "brier_max": 0.13831935184114627,
+  "claims_held": {
+    "phone_delays_onset": 28,
+    "headphones_onset_unchanged": 30,
+    "headphones_more_unnoticed": 30,
+    "dissociation": 30,
+    "group_raises_crossing_no_cw": 30,
+    "more_aborts_no_cw": 30,
+    "rolling_less_exposure": 30
+  },
+  "claims_failed_in": {
+    "phone_delays_onset": [
+      "U_look=3.0",
+      "U_phone=3.6"
+    ],
+    "headphones_onset_unchanged": [],
+    "headphones_more_unnoticed": [],
+    "dissociation": [],
+    "group_raises_crossing_no_cw": [],
+    "more_aborts_no_cw": [],
+    "rolling_less_exposure": []
+  }
+}

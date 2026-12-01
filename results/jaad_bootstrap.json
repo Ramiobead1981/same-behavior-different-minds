@@ -1,0 +1,72 @@
+{
+  "p_model": {
+    "AUC": [
+      0.704,
+      0.875
+    ],
+    "Brier": [
+      0.09,
+      0.16
+    ]
+  },
+  "p_logreg": {
+    "AUC": [
+      0.697,
+      0.877
+    ],
+    "Brier": [
+      0.093,
+      0.161
+    ]
+  },
+  "p_crosswalk": {
+    "AUC": [
+      0.62,
+      0.834
+    ],
+    "Brier": [
+      0.093,
+      0.154
+    ]
+  },
+  "p_base": {
+    "AUC": [
+      0.5,
+      0.5
+    ],
+    "Brier": [
+      0.123,
+      0.199
+    ]
+  },
+  "model_minus_logreg": {
+    "AUC": [
+      -0.06,
+      0.057
+    ],
+    "Brier": [
+      -0.019,
+      0.017
+    ]
+  },
+  "model_minus_crosswalk_only": {
+    "AUC": [
+      -0.0,
+      0.123
+    ]
+  },
+  "param_stability": {
+    "U_cross": {
+      "mean": -0.15,
+      "sd": 0.69
+    },
+    "B_crosswalk": {
+      "mean": 3.86,
+      "sd": 0.83
+    },
+    "U_keep_walking": {
+      "mean": 2.06,
+      "sd": 2.07
+    }
+  }
+}
